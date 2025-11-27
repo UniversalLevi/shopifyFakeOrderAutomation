@@ -1,0 +1,37 @@
+[
+  {
+    "product_id": 9266193596648,
+    "product_title": "T-Shirt - Small",
+    "variant_id": 47843330523368,
+    "price": "29.99",
+    "sku": "TSHIRT-SM"
+  },
+  {
+    "product_id": 9266193662184,
+    "product_title": "T-Shirt - Medium",
+    "variant_id": 47843330949352,
+    "price": "29.99",
+    "sku": "TSHIRT-MD"
+  },
+  {
+    "product_id": 9266193760488,
+    "product_title": "T-Shirt - Large",
+    "variant_id": 47843331145960,
+    "price": "29.99",
+    "sku": "TSHIRT-LG"
+  },
+  {
+    "product_id": 9266193826024,
+    "product_title": "Hoodie - Black",
+    "variant_id": 47843331473640,
+    "price": "49.99",
+    "sku": "HOODIE-BLK"
+  },
+  {
+    "product_id": 9266193891560,
+    "product_title": "Jeans - Blue",
+    "variant_id": 47843331670248,
+    "price": "59.99",
+    "sku": "JEANS-BLU"
+  }
+]

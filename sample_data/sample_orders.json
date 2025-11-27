@@ -1,0 +1,55 @@
+{
+  "orders": [
+    {
+      "customer": {
+        "name": "John Doe",
+        "email": "john.doe@example.com",
+        "phone": "1234567890",
+        "address": "123 Main Street",
+        "city": "New York",
+        "state": "NY",
+        "zip": "10001",
+        "country": "United States"
+      },
+      "products": [
+        {
+          "variant_id": 47745592164584,
+          "quantity": 1
+        },
+        {
+          "variant_id": 47745592164584,
+          "quantity": 2
+        }
+      ],
+      "tags": [
+        "auto-created",
+        "COD",
+        "campaign-2024"
+      ],
+      "note": "Please call before delivery"
+    },
+    {
+      "customer": {
+        "name": "Jane Smith",
+        "email": "jane.smith@example.com",
+        "phone": "0987654321",
+        "address": "456 Oak Avenue",
+        "city": "Los Angeles",
+        "state": "CA",
+        "zip": "90001",
+        "country": "United States"
+      },
+      "products": [
+        {
+          "quantity": 1,
+          "variant_id": 47745592164584
+        }
+      ],
+      "tags": [
+        "auto-created",
+        "COD"
+      ],
+      "note": "Leave at front door"
+    }
+  ]
+}

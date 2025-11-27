@@ -1,0 +1,5 @@
+name,email,phone,address,city,state,zip,country
+John Doe,john.doe@example.com,1234567890,123 Main Street,New York,NY,10001,United States
+Jane Smith,jane.smith@example.com,0987654321,456 Oak Avenue,Los Angeles,CA,90001,United States
+Bob Johnson,bob.johnson@example.com,5551234567,789 Pine Road,Chicago,IL,60601,United States
+
