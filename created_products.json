@@ -1,37 +1,534 @@
 [
   {
-    "product_id": 9266193596648,
-    "product_title": "T-Shirt - Small",
-    "variant_id": 47843330523368,
-    "price": "29.99",
-    "sku": "TSHIRT-SM"
+    "product_id": 9266196775144,
+    "product_title": "Classic Cotton T-Shirt - Black",
+    "variant_id": 47843353559272,
+    "price": "24.99",
+    "sku": "TSHIRT-BLK"
   },
   {
-    "product_id": 9266193662184,
-    "product_title": "T-Shirt - Medium",
-    "variant_id": 47843330949352,
-    "price": "29.99",
-    "sku": "TSHIRT-MD"
+    "product_id": 9266196807912,
+    "product_title": "Classic Cotton T-Shirt - White",
+    "variant_id": 47843353592040,
+    "price": "24.99",
+    "sku": "TSHIRT-WHT"
   },
   {
-    "product_id": 9266193760488,
-    "product_title": "T-Shirt - Large",
-    "variant_id": 47843331145960,
-    "price": "29.99",
-    "sku": "TSHIRT-LG"
+    "product_id": 9266196840680,
+    "product_title": "Classic Cotton T-Shirt - Navy",
+    "variant_id": 47843353624808,
+    "price": "24.99",
+    "sku": "TSHIRT-NVY"
   },
   {
-    "product_id": 9266193826024,
-    "product_title": "Hoodie - Black",
-    "variant_id": 47843331473640,
-    "price": "49.99",
+    "product_id": 9266196873448,
+    "product_title": "Classic Cotton T-Shirt - Gray",
+    "variant_id": 47843353657576,
+    "price": "24.99",
+    "sku": "TSHIRT-GRY"
+  },
+  {
+    "product_id": 9266196906216,
+    "product_title": "V-Neck T-Shirt - Black",
+    "variant_id": 47843353690344,
+    "price": "26.99",
+    "sku": "VNECK-BLK"
+  },
+  {
+    "product_id": 9266196938984,
+    "product_title": "V-Neck T-Shirt - White",
+    "variant_id": 47843353723112,
+    "price": "26.99",
+    "sku": "VNECK-WHT"
+  },
+  {
+    "product_id": 9266196971752,
+    "product_title": "Premium Pullover Hoodie - Black",
+    "variant_id": 47843353755880,
+    "price": "59.99",
     "sku": "HOODIE-BLK"
   },
   {
-    "product_id": 9266193891560,
-    "product_title": "Jeans - Blue",
-    "variant_id": 47843331670248,
+    "product_id": 9266197004520,
+    "product_title": "Premium Pullover Hoodie - Gray",
+    "variant_id": 47843353788648,
     "price": "59.99",
-    "sku": "JEANS-BLU"
+    "sku": "HOODIE-GRY"
+  },
+  {
+    "product_id": 9266197037288,
+    "product_title": "Premium Pullover Hoodie - Navy",
+    "variant_id": 47843353821416,
+    "price": "59.99",
+    "sku": "HOODIE-NVY"
+  },
+  {
+    "product_id": 9266197070056,
+    "product_title": "Zip-Up Hoodie - Black",
+    "variant_id": 47843353854184,
+    "price": "64.99",
+    "sku": "ZIPHOOD-BLK"
+  },
+  {
+    "product_id": 9266197102824,
+    "product_title": "Crew Neck Sweatshirt - Charcoal",
+    "variant_id": 47843353886952,
+    "price": "49.99",
+    "sku": "CREW-CHAR"
+  },
+  {
+    "product_id": 9266197135592,
+    "product_title": "Crew Neck Sweatshirt - Burgundy",
+    "variant_id": 47843353919720,
+    "price": "49.99",
+    "sku": "CREW-BURG"
+  },
+  {
+    "product_id": 9266197168360,
+    "product_title": "Slim Fit Jeans - Dark Blue",
+    "variant_id": 47843353952488,
+    "price": "79.99",
+    "sku": "JEANS-DBLU"
+  },
+  {
+    "product_id": 9266197201128,
+    "product_title": "Slim Fit Jeans - Light Blue",
+    "variant_id": 47843353985256,
+    "price": "79.99",
+    "sku": "JEANS-LBLU"
+  },
+  {
+    "product_id": 9266197233896,
+    "product_title": "Straight Leg Jeans - Black",
+    "variant_id": 47843354018024,
+    "price": "79.99",
+    "sku": "JEANS-BLK"
+  },
+  {
+    "product_id": 9266197266664,
+    "product_title": "Chino Pants - Khaki",
+    "variant_id": 47843354050792,
+    "price": "69.99",
+    "sku": "CHINO-KHA"
+  },
+  {
+    "product_id": 9266197299432,
+    "product_title": "Chino Pants - Navy",
+    "variant_id": 47843354083560,
+    "price": "69.99",
+    "sku": "CHINO-NVY"
+  },
+  {
+    "product_id": 9266197332200,
+    "product_title": "Jogger Pants - Black",
+    "variant_id": 47843354116328,
+    "price": "54.99",
+    "sku": "JOGGER-BLK"
+  },
+  {
+    "product_id": 9266197364968,
+    "product_title": "Jogger Pants - Gray",
+    "variant_id": 47843354149096,
+    "price": "54.99",
+    "sku": "JOGGER-GRY"
+  },
+  {
+    "product_id": 9266197397736,
+    "product_title": "Denim Jacket - Blue",
+    "variant_id": 47843354181864,
+    "price": "89.99",
+    "sku": "DENIM-JKT"
+  },
+  {
+    "product_id": 9266197430504,
+    "product_title": "Bomber Jacket - Black",
+    "variant_id": 47843354214632,
+    "price": "99.99",
+    "sku": "BOMBER-BLK"
+  },
+  {
+    "product_id": 9266197463272,
+    "product_title": "Windbreaker - Navy",
+    "variant_id": 47843354247400,
+    "price": "74.99",
+    "sku": "WIND-NVY"
+  },
+  {
+    "product_id": 9266197496040,
+    "product_title": "Puffer Vest - Black",
+    "variant_id": 47843354280168,
+    "price": "79.99",
+    "sku": "PUFFER-VST"
+  },
+  {
+    "product_id": 9266197528808,
+    "product_title": "Cargo Shorts - Khaki",
+    "variant_id": 47843354312936,
+    "price": "49.99",
+    "sku": "CARGO-KHA"
+  },
+  {
+    "product_id": 9266197561576,
+    "product_title": "Athletic Shorts - Black",
+    "variant_id": 47843354345704,
+    "price": "34.99",
+    "sku": "ATH-SHORT"
+  },
+  {
+    "product_id": 9266197594344,
+    "product_title": "Chino Shorts - Navy",
+    "variant_id": 47843354378472,
+    "price": "44.99",
+    "sku": "CHINO-SHORT"
+  },
+  {
+    "product_id": 9266197627112,
+    "product_title": "Classic Canvas Sneakers - White",
+    "variant_id": 47843354411240,
+    "price": "59.99",
+    "sku": "SNEAK-WHT"
+  },
+  {
+    "product_id": 9266197659880,
+    "product_title": "Classic Canvas Sneakers - Black",
+    "variant_id": 47843354444008,
+    "price": "59.99",
+    "sku": "SNEAK-BLK"
+  },
+  {
+    "product_id": 9266197692648,
+    "product_title": "Running Shoes - Gray",
+    "variant_id": 47843354476776,
+    "price": "89.99",
+    "sku": "RUN-GRY"
+  },
+  {
+    "product_id": 9266197758184,
+    "product_title": "Leather Boots - Brown",
+    "variant_id": 47843354542312,
+    "price": "129.99",
+    "sku": "BOOT-BRN"
+  },
+  {
+    "product_id": 9266197790952,
+    "product_title": "Leather Boots - Black",
+    "variant_id": 47843354575080,
+    "price": "129.99",
+    "sku": "BOOT-BLK"
+  },
+  {
+    "product_id": 9266197823720,
+    "product_title": "Slip-On Loafers - Brown",
+    "variant_id": 47843354607848,
+    "price": "79.99",
+    "sku": "LOAFER-BRN"
+  },
+  {
+    "product_id": 9266197856488,
+    "product_title": "Slip-On Loafers - Black",
+    "variant_id": 47843354640616,
+    "price": "79.99",
+    "sku": "LOAFER-BLK"
+  },
+  {
+    "product_id": 9266197922024,
+    "product_title": "Leather Messenger Bag - Brown",
+    "variant_id": 47843354706152,
+    "price": "149.99",
+    "sku": "MSG-BRN"
+  },
+  {
+    "product_id": 9266197954792,
+    "product_title": "Leather Messenger Bag - Black",
+    "variant_id": 47843354738920,
+    "price": "149.99",
+    "sku": "MSG-BLK"
+  },
+  {
+    "product_id": 9266198020328,
+    "product_title": "Canvas Backpack - Navy",
+    "variant_id": 47843354804456,
+    "price": "69.99",
+    "sku": "BACKPACK-NVY"
+  },
+  {
+    "product_id": 9266198053096,
+    "product_title": "Canvas Backpack - Black",
+    "variant_id": 47843354837224,
+    "price": "69.99",
+    "sku": "BACKPACK-BLK"
+  },
+  {
+    "product_id": 9266198085864,
+    "product_title": "Leather Wallet - Brown",
+    "variant_id": 47843354869992,
+    "price": "39.99",
+    "sku": "WALLET-BRN"
+  },
+  {
+    "product_id": 9266198151400,
+    "product_title": "Leather Wallet - Black",
+    "variant_id": 47843354935528,
+    "price": "39.99",
+    "sku": "WALLET-BLK"
+  },
+  {
+    "product_id": 9266198184168,
+    "product_title": "Leather Belt - Brown",
+    "variant_id": 47843354968296,
+    "price": "44.99",
+    "sku": "BELT-BRN"
+  },
+  {
+    "product_id": 9266198216936,
+    "product_title": "Leather Belt - Black",
+    "variant_id": 47843355001064,
+    "price": "44.99",
+    "sku": "BELT-BLK"
+  },
+  {
+    "product_id": 9266198249704,
+    "product_title": "Classic Leather Watch - Brown",
+    "variant_id": 47843355033832,
+    "price": "129.99",
+    "sku": "WATCH-BRN"
+  },
+  {
+    "product_id": 9266198282472,
+    "product_title": "Classic Leather Watch - Black",
+    "variant_id": 47843355066600,
+    "price": "129.99",
+    "sku": "WATCH-BLK"
+  },
+  {
+    "product_id": 9266198315240,
+    "product_title": "Stainless Steel Watch - Silver",
+    "variant_id": 47843355099368,
+    "price": "149.99",
+    "sku": "WATCH-SLV"
+  },
+  {
+    "product_id": 9266198348008,
+    "product_title": "Sunglasses - Black Frame",
+    "variant_id": 47843355132136,
+    "price": "79.99",
+    "sku": "SUNGLASS-BLK"
+  },
+  {
+    "product_id": 9266198380776,
+    "product_title": "Sunglasses - Aviator",
+    "variant_id": 47843355164904,
+    "price": "89.99",
+    "sku": "SUNGLASS-AVI"
+  },
+  {
+    "product_id": 9266198413544,
+    "product_title": "Wireless Bluetooth Earbuds",
+    "variant_id": 47843355197672,
+    "price": "79.99",
+    "sku": "EARBUDS"
+  },
+  {
+    "product_id": 9266198446312,
+    "product_title": "Portable Power Bank 10000mAh",
+    "variant_id": 47843355230440,
+    "price": "34.99",
+    "sku": "POWERBANK"
+  },
+  {
+    "product_id": 9266198479080,
+    "product_title": "USB-C Charging Cable 6ft",
+    "variant_id": 47843355263208,
+    "price": "19.99",
+    "sku": "CABLE-USB"
+  },
+  {
+    "product_id": 9266198511848,
+    "product_title": "Phone Case - Clear",
+    "variant_id": 47843355295976,
+    "price": "24.99",
+    "sku": "CASE-CLR"
+  },
+  {
+    "product_id": 9266198544616,
+    "product_title": "Phone Case - Black",
+    "variant_id": 47843355328744,
+    "price": "24.99",
+    "sku": "CASE-BLK"
+  },
+  {
+    "product_id": 9266198577384,
+    "product_title": "Wireless Charging Pad",
+    "variant_id": 47843355361512,
+    "price": "39.99",
+    "sku": "CHARGER-PAD"
+  },
+  {
+    "product_id": 9266198610152,
+    "product_title": "Bluetooth Speaker",
+    "variant_id": 47843355394280,
+    "price": "59.99",
+    "sku": "SPEAKER"
+  },
+  {
+    "product_id": 9266198642920,
+    "product_title": "Laptop Stand - Aluminum",
+    "variant_id": 47843355427048,
+    "price": "49.99",
+    "sku": "LAPTOP-STD"
+  },
+  {
+    "product_id": 9266198675688,
+    "product_title": "Ceramic Coffee Mug - White",
+    "variant_id": 47843355459816,
+    "price": "14.99",
+    "sku": "MUG-WHT"
+  },
+  {
+    "product_id": 9266198708456,
+    "product_title": "Ceramic Coffee Mug - Black",
+    "variant_id": 47843355492584,
+    "price": "14.99",
+    "sku": "MUG-BLK"
+  },
+  {
+    "product_id": 9266198741224,
+    "product_title": "Stainless Steel Water Bottle",
+    "variant_id": 47843355525352,
+    "price": "29.99",
+    "sku": "BOTTLE"
+  },
+  {
+    "product_id": 9266198773992,
+    "product_title": "Yoga Mat - Purple",
+    "variant_id": 47843355558120,
+    "price": "39.99",
+    "sku": "YOGA-PUR"
+  },
+  {
+    "product_id": 9266198806760,
+    "product_title": "Yoga Mat - Blue",
+    "variant_id": 47843355590888,
+    "price": "39.99",
+    "sku": "YOGA-BLU"
+  },
+  {
+    "product_id": 9266198839528,
+    "product_title": "Throw Pillow - Gray",
+    "variant_id": 47843355623656,
+    "price": "24.99",
+    "sku": "PILLOW-GRY"
+  },
+  {
+    "product_id": 9266198872296,
+    "product_title": "Throw Pillow - Navy",
+    "variant_id": 47843355656424,
+    "price": "24.99",
+    "sku": "PILLOW-NVY"
+  },
+  {
+    "product_id": 9266198905064,
+    "product_title": "Desk Organizer - Black",
+    "variant_id": 47843355689192,
+    "price": "34.99",
+    "sku": "ORGANIZER"
+  },
+  {
+    "product_id": 9266198937832,
+    "product_title": "LED Desk Lamp",
+    "variant_id": 47843355721960,
+    "price": "49.99",
+    "sku": "LAMP-LED"
+  },
+  {
+    "product_id": 9266198970600,
+    "product_title": "Wall Clock - Modern",
+    "variant_id": 47843355754728,
+    "price": "44.99",
+    "sku": "CLOCK"
+  },
+  {
+    "product_id": 9266199003368,
+    "product_title": "Resistance Bands Set",
+    "variant_id": 47843355787496,
+    "price": "29.99",
+    "sku": "BANDS"
+  },
+  {
+    "product_id": 9266199036136,
+    "product_title": "Jump Rope - Adjustable",
+    "variant_id": 47843355820264,
+    "price": "19.99",
+    "sku": "ROPE"
+  },
+  {
+    "product_id": 9266199068904,
+    "product_title": "Foam Roller - Blue",
+    "variant_id": 47843355853032,
+    "price": "34.99",
+    "sku": "ROLLER"
+  },
+  {
+    "product_id": 9266199101672,
+    "product_title": "Dumbbells Set - 10lb",
+    "variant_id": 47843355885800,
+    "price": "49.99",
+    "sku": "DUMB-10"
+  },
+  {
+    "product_id": 9266199134440,
+    "product_title": "Gym Towel - Microfiber",
+    "variant_id": 47843355918568,
+    "price": "16.99",
+    "sku": "TOWEL"
+  },
+  {
+    "product_id": 9266199167208,
+    "product_title": "Notebook - Lined",
+    "variant_id": 47843355951336,
+    "price": "12.99",
+    "sku": "NOTE-LINED"
+  },
+  {
+    "product_id": 9266199199976,
+    "product_title": "Notebook - Grid",
+    "variant_id": 47843355984104,
+    "price": "12.99",
+    "sku": "NOTE-GRID"
+  },
+  {
+    "product_id": 9266199232744,
+    "product_title": "Pen Set - Black Ink",
+    "variant_id": 47843356016872,
+    "price": "19.99",
+    "sku": "PEN-SET"
+  },
+  {
+    "product_id": 9266199265512,
+    "product_title": "Desk Calendar 2024",
+    "variant_id": 47843356049640,
+    "price": "24.99",
+    "sku": "CALENDAR"
+  },
+  {
+    "product_id": 9266199298280,
+    "product_title": "Travel Toiletry Bag",
+    "variant_id": 47843356082408,
+    "price": "29.99",
+    "sku": "TOILETRY"
+  },
+  {
+    "product_id": 9266199331048,
+    "product_title": "Shaving Kit - Premium",
+    "variant_id": 47843356115176,
+    "price": "49.99",
+    "sku": "SHAVE-KIT"
+  },
+  {
+    "product_id": 9266199363816,
+    "product_title": "Grooming Set",
+    "variant_id": 47843356147944,
+    "price": "39.99",
+    "sku": "GROOM"
   }
 ]
